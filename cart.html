@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ANTHRACITE — Cart</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-theme="light">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-inner container">
+      <div class="logo">ANTHRACITE</div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Search -->
+        <div class="search-wrapper">
+          <input type="text" placeholder="Search..." class="search-input"/>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+
+        <!-- Account -->
+        <a href="account.html" class="icon-btn">👤</a>
+
+        <!-- Cart -->
+        <a href="cart.html" class="icon-btn">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CART MAIN ================= -->
+  <main class="container" style="padding: 80px 0;">
+    <h1 class="section-header" style="margin-bottom: 40px;">Your Cart</h1>
+
+    <div class="cart-inner" style="display: flex; flex-direction: column; gap: 32px;">
+
+      <!-- Cart Items -->
+      <div class="cart-items value-card">
+        <ul id="cartList" style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px;">
+          <!-- JS will populate items here from localStorage -->
+        </ul>
+      </div>
+
+      <!-- Cart Summary -->
+      <div class="cart-summary value-card">
+        <h3>Summary</h3>
+        <p id="cartTotal">Total: $0</p>
+        <button class="btn btn-primary" onclick="checkout()">Checkout</button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-inner container">
+
+      <div class="footer-brand">
+        <div class="footer-logo">ANTHRACITE</div>
+        <p>
+          Premium everyday clothing with a luxury attitude.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="shop.html">All Products</a>
+          <a href="favorites.html">Favorites</a>
+          <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="account.html">Account</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="shipping.html">Shipping</a>
+          <a href="returns.html">Returns</a>
+          <a href="policy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ANTHRACITE. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // Populate cart from localStorage
+    function updateCart() {
+      const cart = JSON.parse(localStorage.getItem('cart')) || [];
+      const cartList = document.getElementById('cartList');
+      const cartTotal = document.getElementById('cartTotal');
+      cartList.innerHTML = '';
+      let total = 0;
+      cart.forEach((item, index) => {
+        total += item.price;
+        const li = document.createElement('li');
+        li.style.display = 'flex';
+        li.style.justifyContent = 'space-between';
+        li.style.alignItems = 'center';
+        li.innerHTML = `
+          <span>${item.name} — $${item.price}</span>
+          <button class="btn btn-small btn-outline" onclick="removeItem(${index})">Remove</button>
+        `;
+        cartList.appendChild(li);
+      });
+      cartTotal.textContent = 'Total: $' + total;
+    }
+
+    function removeItem(index) {
+      let cart = JSON.parse(localStorage.getItem('cart')) || [];
+      cart.splice(index, 1);
+      localStorage.setItem('cart', JSON.stringify(cart));
+      updateCart();
+    }
+
+    function checkout() {
+      alert('Proceeding to checkout...');
+    }
+
+    document.addEventListener('DOMContentLoaded', updateCart);
+  </script>
+
+</body>
+</html>
+

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ANTHRACITE — Favorites</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-theme="light">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-inner container">
+      <div class="logo">ANTHRACITE</div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Search -->
+        <div class="search-wrapper">
+          <input type="text" placeholder="Search..." class="search-input"/>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+
+        <!-- Account -->
+        <a href="account.html" class="icon-btn">👤</a>
+
+        <!-- Cart -->
+        <a href="cart.html" class="icon-btn">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FAVORITES MAIN ================= -->
+  <main class="container" style="padding: 80px 0;">
+    <h1 class="section-header" style="margin-bottom: 40px;">Your Favorites</h1>
+
+    <div class="favorites-grid product-grid">
+      <!-- JS/HTML can populate favorite items -->
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/images/product1.jpg" alt="Favorite Item 1"/>
+        </div>
+        <div class="product-info">
+          <h3>Minimal Hoodie</h3>
+          <p class="product-price">$129</p>
+          <div class="product-actions">
+            <a href="product.html" class="btn btn-small">View</a>
+            <button class="btn btn-small btn-outline" onclick="alert('Added to cart')">
+              Add
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/images/product2.jpg" alt="Favorite Item 2"/>
+        </div>
+        <div class="product-info">
+          <h3>Tailored Pants</h3>
+          <p class="product-price">$149</p>
+          <div class="product-actions">
+            <a href="product.html" class="btn btn-small">View</a>
+            <button class="btn btn-small btn-outline" onclick="alert('Added to cart')">
+              Add
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/images/product3.jpg" alt="Favorite Item 3"/>
+        </div>
+        <div class="product-info">
+          <h3>Structured Jacket</h3>
+          <p class="product-price">$249</p>
+          <div class="product-actions">
+            <a href="product.html" class="btn btn-small">View</a>
+            <button class="btn btn-small btn-outline" onclick="alert('Added to cart')">
+              Add
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-inner container">
+
+      <div class="footer-brand">
+        <div class="footer-logo">ANTHRACITE</div>
+        <p>
+          Premium everyday clothing with a luxury attitude.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="shop.html">All Products</a>
+          <a href="favorites.html">Favorites</a>
+          <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="account.html">Account</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="shipping.html">Shipping</a>
+          <a href="returns.html">Returns</a>
+          <a href="policy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ANTHRACITE. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

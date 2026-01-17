@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ANTHRACITE — Premium Clothing Store</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-theme="light">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-inner container">
+      <div class="logo">ANTHRACITE</div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Search -->
+        <div class="search-wrapper">
+          <input type="text" placeholder="Search..." class="search-input"/>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          🌙
+        </button>
+
+        <!-- Account -->
+        <a href="account.html" class="icon-btn">👤</a>
+
+        <!-- Cart -->
+        <a href="cart.html" class="icon-btn">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-inner container">
+      <div class="hero-text">
+        <span class="hero-eyebrow" data-i18n="heroEyebrow">Premium Everyday Wear</span>
+        <h1 class="hero-title" data-i18n="heroTitle">
+          Clothing that feels expensive,<br/>
+          because it is designed properly.
+        </h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Thoughtful silhouettes. Honest materials. Modern minimalism
+          with a luxury attitude.
+        </p>
+
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary" data-i18n="heroPrimaryBtn">
+            Shop Collection
+          </a>
+          <a href="about.html" class="btn btn-secondary" data-i18n="heroSecondaryBtn">
+            About Brand
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="assets/images/hero.jpg" alt="Premium clothing model"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRUST / BRAND VALUES ================= -->
+  <section class="values">
+    <div class="values-inner container">
+      <div class="value-card">
+        <h3 data-i18n="value1Title">Premium Materials</h3>
+        <p data-i18n="value1Text">
+          We use only carefully sourced fabrics designed to age beautifully
+          and feel better over time.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3 data-i18n="value2Title">Modern Tailoring</h3>
+        <p data-i18n="value2Text">
+          Clean silhouettes, balanced proportions and timeless cuts
+          built for everyday wear.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3 data-i18n="value3Title">Ethical Production</h3>
+        <p data-i18n="value3Text">
+          Transparent manufacturing with fair labor and sustainable practices.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED PRODUCTS ================= -->
+  <section class="featured">
+    <div class="featured-inner container">
+      <div class="section-header">
+        <h2 data-i18n="featuredTitle">Featured Collection</h2>
+        <p data-i18n="featuredSubtitle">
+          A selection of our most popular pieces this season.
+        </p>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- PRODUCT CARD -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/images/product1.jpg" alt="Premium Hoodie"/>
+          </div>
+          <div class="product-info">
+            <h3>Minimal Hoodie</h3>
+            <p class="product-price">$129</p>
+            <div class="product-actions">
+              <a href="product.html" class="btn btn-small">View</a>
+              <button class="btn btn-small btn-outline" onclick="addToCart('Minimal Hoodie', 129)">
+                Add
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/images/product2.jpg" alt="Tailored Pants"/>
+          </div>
+          <div class="product-info">
+            <h3>Tailored Pants</h3>
+            <p class="product-price">$149</p>
+            <div class="product-actions">
+              <a href="product.html" class="btn btn-small">View</a>
+              <button class="btn btn-small btn-outline" onclick="addToCart('Tailored Pants', 149)">
+                Add
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/images/product3.jpg" alt="Structured Jacket"/>
+          </div>
+          <div class="product-info">
+            <h3>Structured Jacket</h3>
+            <p class="product-price">$249</p>
+            <div class="product-actions">
+              <a href="product.html" class="btn btn-small">View</a>
+              <button class="btn btn-small btn-outline" onclick="addToCart('Structured Jacket', 249)">
+                Add
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="assets/images/product4.jpg" alt="Oversized Tee"/>
+          </div>
+          <div class="product-info">
+            <h3>Oversized Tee</h3>
+            <p class="product-price">$69</p>
+            <div class="product-actions">
+              <a href="product.html" class="btn btn-small">View</a>
+              <button class="btn btn-small btn-outline" onclick="addToCart('Oversized Tee', 69)">
+                Add
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-footer">
+        <a href="shop.html" class="btn btn-primary" data-i18n="featuredCta">
+          View Full Collection
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BRAND STORY PREVIEW ================= -->
+  <section class="brand-story">
+    <div class="brand-story-inner container">
+      <div class="brand-story-text">
+        <h2 data-i18n="storyTitle">Designed with intention</h2>
+        <p data-i18n="storyText">
+          ANTHRACITE was founded on the belief that clothing should feel
+          expensive not because of logos, but because of design, fit and
+          materials. We build modern essentials for people who appreciate
+          quiet confidence.
+        </p>
+        <a href="about.html" class="btn btn-secondary" data-i18n="storyBtn">
+          Learn more about us
+        </a>
+      </div>
+
+      <div class="brand-story-visual">
+        <div class="brand-story-image-frame">
+          <img src="assets/images/story.jpg" alt="Brand atelier"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="newsletter">
+    <div class="newsletter-inner container">
+      <h2 data-i18n="newsletterTitle">Join our community</h2>
+      <p data-i18n="newsletterText">
+        Get early access to new drops, private sales and design stories.
+      </p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required/>
+        <button type="submit" class="btn btn-primary" data-i18n="newsletterBtn">
+          Subscribe
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-inner container">
+
+      <div class="footer-brand">
+        <div class="footer-logo">ANTHRACITE</div>
+        <p data-i18n="footerText">
+          Premium everyday clothing with a luxury attitude.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <a href="shop.html">All Products</a>
+          <a href="favorites.html">Favorites</a>
+          <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="account.html">Account</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support</h4>
+          <a href="shipping.html">Shipping</a>
+          <a href="returns.html">Returns</a>
+          <a href="policy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ANTHRACITE. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
